@@ -110,12 +110,3 @@ For the underlying graph search, the priority-queue implementation has approxima
 **Space:** `O(V + E)`
 
 where `V` is the number of states and `E` is the number of available transitions.
-
-## Notes
-
-This is an educational implementation designed to demonstrate the planning concepts required by the assignment. It is a simplified D\* Lite-style implementation rather than a full textbook implementation of every D\* Lite optimization such as `km`, `CalculateKey()` and `UpdateVertex()`.
-
-## Author
-
-B.Tech Computer Science and Engineering
-PCCST503 – Machine Learning
